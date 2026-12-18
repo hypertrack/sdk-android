@@ -1,5 +1,15 @@
 # Changelog
 
+## [7.16.0] - 2026-12-18
+
+### Added
+
+- You can now make a one-time remote request for a worker's location without starting continuous tracking.
+
+### Fixed
+
+- Switching workers while an order starts no longer assigns the order to the next worker. Set `HyperTrack.workerHandle` to a nonempty value before tracking an order. The SDK uses the handle from that call.
+
 ## [7.15.0] - 2026-11-21
 
 ### Fixed
@@ -1073,3 +1083,4 @@ We are excited to announce the release of HyperTrack Android SDK 7.0.0, a major 
 [7.13.0]: https://github.com/hypertrack/sdk-android/releases/tag/7.13.0
 [7.14.0]: https://github.com/hypertrack/sdk-android/releases/tag/7.14.0
 [7.15.0]: https://github.com/hypertrack/sdk-android/releases/tag/7.15.0
+[7.16.0]: https://github.com/hypertrack/sdk-android/releases/tag/7.16.0
